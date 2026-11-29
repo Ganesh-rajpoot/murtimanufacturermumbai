@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Ganesh Enterprises",
-  url: "https://www.ganeshenterprises.in",
+  url: "https://www.my99store.com",
   description:
     "Ganesh Enterprises is a premium fiber murti manufacturer in Mumbai. We manufacture custom fiberglass statues — religious, Christian, Buddha, garden & decorative — for wholesale and retail buyers across India.",
   keywords: [
@@ -16,6 +16,11 @@ export const siteConfig = {
   whatsappNumber: "916306113942",
   whatsappDisplay: "+91 63061 13942",
   location: "Mumbai, Maharashtra, India",
+  // ✅ GST details
+  gstin: "27JRMPK5870E1Z9",
+  gstState: "Maharashtra (27)",
+  businessType: "Manufacturer",
+  legalName: "Ganesh Enterprises",
 };
 
 export const whatsappMessages = {
