@@ -1,0 +1,196 @@
+/* @import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-ivory text-forest font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+  ::selection {
+    @apply bg-gold/30 text-forest;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8 lg:px-12;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-forest px-7 py-3.5 text-sm font-medium tracking-wide text-ivory transition-colors duration-200 hover:bg-emerald focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-gold px-7 py-3.5 text-sm font-medium tracking-wide text-emerald transition-colors duration-200 hover:bg-[#b8955a] focus:outline-none focus-visible:ring-2 focus-visible:ring-forest;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-gold/60 px-7 py-3.5 text-sm font-medium tracking-wide text-ivory transition-colors duration-200 hover:border-gold hover:text-gold;
+  }
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-forest/30 px-7 py-3.5 text-sm font-medium tracking-wide text-forest transition-colors duration-200 hover:border-forest hover:bg-forest hover:text-ivory;
+  }
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.25em] text-gold;
+  }
+  .heading-xl {
+    @apply text-4xl leading-[1.1] sm:text-5xl lg:text-6xl;
+  }
+  .heading-lg {
+    @apply text-3xl leading-tight sm:text-4xl lg:text-5xl;
+  }
+  .heading-md {
+    @apply text-2xl leading-tight sm:text-3xl;
+  }
+} */
+
+
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+/* @layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-ivory text-forest font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+  ::selection {
+    @apply bg-gold/30 text-forest;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8 lg:px-12;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-forest px-7 py-3.5 text-sm font-medium tracking-wide text-ivory transition-colors duration-200 hover:bg-emerald focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-gold px-7 py-3.5 text-sm font-medium tracking-wide text-emerald transition-colors duration-200 hover:bg-[#b8955a] focus:outline-none focus-visible:ring-2 focus-visible:ring-forest;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-gold/60 px-7 py-3.5 text-sm font-medium tracking-wide text-ivory transition-colors duration-200 hover:border-gold hover:text-gold;
+  }
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-forest/30 px-7 py-3.5 text-sm font-medium tracking-wide text-forest transition-colors duration-200 hover:border-forest hover:bg-forest hover:text-ivory;
+  }
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.25em] text-gold;
+  }
+  .heading-xl {
+    @apply text-4xl leading-[1.1] sm:text-5xl lg:text-6xl;
+  }
+  .heading-lg {
+    @apply text-3xl leading-tight sm:text-4xl lg:text-5xl;
+  }
+  .heading-md {
+    @apply text-2xl leading-tight sm:text-3xl;
+  }
+} */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-cream text-charcoal font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-maroon;
+  }
+  ::selection {
+    @apply bg-gold/30 text-maroon-dark;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8 lg:px-12;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-maroon px-7 py-3.5 text-sm font-medium tracking-wide text-cream transition-all duration-200 hover:bg-maroon-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-gold px-7 py-3.5 text-sm font-semibold tracking-wide text-maroon-dark transition-all duration-200 hover:bg-gold-light focus:outline-none focus-visible:ring-2 focus-visible:ring-maroon focus-visible:ring-offset-2;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-gold/70 px-7 py-3.5 text-sm font-medium tracking-wide text-cream transition-all duration-200 hover:border-gold hover:bg-gold/10 hover:text-gold-light focus:outline-none focus-visible:ring-2 focus-visible:ring-gold;
+  }
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-maroon/25 px-7 py-3.5 text-sm font-medium tracking-wide text-maroon transition-all duration-200 hover:border-maroon hover:bg-maroon hover:text-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-gold;
+  }
+
+  /* Typography helpers */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.28em] text-gold;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-8 bg-gold;
+  }
+  .eyebrow-center::before {
+    @apply hidden;
+  }
+
+  .heading-xl {
+    @apply text-4xl leading-[1.05] sm:text-5xl lg:text-6xl;
+  }
+  .heading-lg {
+    @apply text-3xl leading-[1.1] sm:text-4xl lg:text-5xl;
+  }
+  .heading-md {
+    @apply text-2xl leading-tight sm:text-3xl;
+  }
+
+  /* Gold rule divider */
+  .gold-rule {
+    @apply h-px w-16 bg-gold;
+  }
+
+  /* Premium card */
+  .card-premium {
+    @apply border border-charcoal/10 bg-white shadow-card transition-shadow duration-300 hover:shadow-lg;
+  }
+}
