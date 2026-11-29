@@ -76,9 +76,9 @@
 // </section>
 
 
+import { Suspense } from "react";
 import type { Metadata } from "next";
-import { categories, products, Category } from "@/data/products";
-import ProductCard from "@/components/ProductCard";
+import { categories, Category } from "@/data/products";
 import CatalogueFilter from "@/components/CatalogueFilter";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { whatsappMessages, siteConfig } from "@/lib/site";
@@ -90,14 +90,24 @@ export const metadata: Metadata = {
   alternates: { canonical: `${siteConfig.url}/products` },
 };
 
+async function CatalogueContent({
+  searchParams,
+}: {
+  searchParams: Promise<{ category?: string }>;
+}) {
+  const { category } = await searchParams;
+
+  const initial: Category | "All" =
+    categories.find((c) => c.slug === category)?.name ?? "All";
+
+  return <CatalogueFilter initial={initial} />;
+}
+
 export default function ProductsPage({
   searchParams,
 }: {
-  searchParams: { category?: string };
+  searchParams: Promise<{ category?: string }>;
 }) {
-  const initial: Category | "All" =
-    categories.find((c) => c.slug === searchParams.category)?.name ?? "All";
-
   return (
     <>
       {/* HERO — Deep Maroon */}
@@ -126,7 +136,9 @@ export default function ProductsPage({
       {/* CATALOGUE — Cream */}
       <section className="bg-cream py-16 lg:py-20">
         <div className="container-custom">
-          <CatalogueFilter initial={initial} />
+          <Suspense fallback={<CatalogueFilter initial="All" />}>
+            <CatalogueContent searchParams={searchParams} />
+          </Suspense>
         </div>
       </section>
 
@@ -136,7 +148,7 @@ export default function ProductsPage({
           <div className="mx-auto max-w-xl">
             <div className="mx-auto h-px w-16 bg-gold" />
             <h2 className="heading-lg mt-6 font-display font-medium text-cream">
-              Can't find what you're looking for?
+              Can&apos;t find what you&apos;re looking for?
             </h2>
             <p className="mx-auto mt-4 max-w-md text-sm text-cream/70">
               We manufacture custom fiberglass statues based on your reference

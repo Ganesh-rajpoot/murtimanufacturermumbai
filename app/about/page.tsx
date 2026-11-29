@@ -143,7 +143,7 @@ export default function AboutPage() {
         <div className="container-custom grid items-start gap-12 lg:grid-cols-2">
           <div className="relative aspect-[4/5] w-full overflow-hidden">
             <Image
-              src="/images/about/about.jpg"
+              src="/images/about/about.jpeg"
               alt="Ganesh Enterprises fiber statue workshop in Mumbai"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

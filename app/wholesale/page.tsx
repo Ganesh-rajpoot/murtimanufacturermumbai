@@ -205,7 +205,7 @@ export default function WholesalePage() {
           </div>
           <div className="relative aspect-[4/3] w-full overflow-hidden">
             <Image
-              src="/images/wholesale/wholesale.jpg"
+              src="/images/wholesale/wholesale.png"
               alt="Wholesale fiber murti supply by Ganesh Enterprises, Mumbai"
               fill
               priority

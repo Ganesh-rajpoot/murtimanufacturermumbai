@@ -159,7 +159,7 @@ export default function HomePage() {
 
           <div className="relative aspect-[4/5] w-full overflow-hidden lg:aspect-square">
             <Image
-              src="/images/hero/right_shiv.jpeg"
+              src="/images/hero/jesus.jpeg"
               alt="Premium fiber murti manufactured by Ganesh Enterprises, Mumbai"
               fill
               priority
