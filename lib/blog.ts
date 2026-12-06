@@ -56,6 +56,7 @@ export interface BlogPost {
   description: string;
   date: string;
   author: string;
+  image?: string; // ✅ optional — set via MDX frontmatter
 }
 
 const contentDir = path.join(process.cwd(), "content/blog");
@@ -120,6 +121,7 @@ export function getAllPosts(): BlogPost[] {
         description: fm.description || "",
         date: fm.date || "",
         author: fm.author || "Ganesh Enterprises",
+        image: fm.image || "", // ✅ optional
       };
     });
 

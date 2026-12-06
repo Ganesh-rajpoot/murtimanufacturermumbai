@@ -2,8 +2,13 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getAllPosts, getPostBySlug } from "@/lib/blog";
+import {
+  getAllPosts,
+  getPostBySlug,
+  formatPostDate,
+} from "@/lib/blog";
 import { siteConfig } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
 import { ArrowLeft } from "lucide-react";
 
 export async function generateStaticParams() {
@@ -28,6 +33,8 @@ export async function generateMetadata({
       description: post.description,
       type: "article",
       url: `${siteConfig.url}/blog/${slug}`,
+      publishedTime: post.date || undefined,
+      authors: [post.author],
     },
   };
 }
@@ -45,8 +52,47 @@ async function BlogPostContent({
   // Dynamic import of the MDX file
   const { default: Content } = await import(`@/content/blog/${slug}.mdx`);
 
+  // ✅ BlogPosting schema — built per post
+  const blogPostSchema: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date || undefined,
+    dateModified: post.date || undefined,
+    author: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: siteConfig.url,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteConfig.url}/logo.png`,
+      },
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${siteConfig.url}/blog/${post.slug}`,
+    },
+  };
+
+  // Only add image if the post provides one
+  if (post.image) {
+    blogPostSchema.image = post.image.startsWith("http")
+      ? post.image
+      : `${siteConfig.url}${post.image}`;
+  }
+
+  const formattedDate = formatPostDate(post.date);
+
   return (
     <>
+      {/* ✅ Rich structured data for this article */}
+      <JsonLd data={blogPostSchema} />
+
       <section className="bg-maroon py-16 text-cream lg:py-24">
         <div className="container-custom">
           <Link
@@ -60,12 +106,8 @@ async function BlogPostContent({
           </h1>
           <div className="mt-5 h-px w-16 bg-gold" />
           <p className="mt-4 text-sm text-cream/60">
-            {new Date(post.date).toLocaleDateString("en-IN", {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}{" "}
-            · {post.author}
+            {formattedDate && <>{formattedDate} · </>}
+            {post.author}
           </p>
         </div>
       </section>
@@ -103,5 +145,3 @@ export default function BlogPostPage({
     </Suspense>
   );
 }
-
-

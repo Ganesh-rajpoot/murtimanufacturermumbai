@@ -72,3 +72,48 @@ export default function BlogPage() {
     </>
   );
 }
+
+import { JsonLd } from "@/components/JsonLd";
+
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Ganesh Enterprises",
+  url: "https://my99store.com",
+  logo: "https://my99store.com/logo.png",
+  description:
+    "Premium fiber murti manufacturer in Mumbai, specializing in custom fiberglass statues for wholesale and retail.",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "khairana road ganesh gali near by asalpha metor Mumbai",
+    addressRegion: "Maharashtra",
+    addressCountry: "IN",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+916306113942",
+    contactType: "sales",
+    availableLanguage: ["en", "hi", "mr"],
+  },
+  taxID: "27JRMPK5870E1Z9",
+  vatID: "27JRMPK5870E1Z9",
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Ganesh Enterprises",
+  url: "https://my99store.com",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: "https://my99store.com/products?q={search_term_string}",
+    "query-input": "required name=search_term_string",
+  },
+};
+
+// In component return:
+<>
+  <JsonLd data={organizationSchema} />
+  <JsonLd data={websiteSchema} />
+  {/* page content */}
+</>
