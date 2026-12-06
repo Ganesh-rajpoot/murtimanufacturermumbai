@@ -1,105 +1,3 @@
-// "use client";
-// import { useState, useEffect } from "react";
-// import Link from "next/link";
-// import { Menu, X } from "lucide-react";
-// import WhatsAppButton from "./WhatsAppButton";
-// import { whatsappMessages } from "@/lib/site";
-
-// const nav = [
-//   { href: "/", label: "Home" },
-//   { href: "/products", label: "Catalogue" },
-//   { href: "/custom-manufacturing", label: "Custom Manufacturing" },
-//   { href: "/wholesale", label: "Wholesale" },
-//   { href: "/about", label: "About" },
-//   { href: "/contact", label: "Contact" },
-// ];
-
-// export default function Navbar() {
-//   const [open, setOpen] = useState(false);
-
-//   useEffect(() => {
-//     document.body.style.overflow = open ? "hidden" : "";
-//     return () => {
-//       document.body.style.overflow = "";
-//     };
-//   }, [open]);
-
-//   return (
-//     <header className="sticky top-0 z-50 border-b border-forest/10 bg-ivory/95 backdrop-blur-sm">
-//       <div className="container-custom flex h-16 items-center justify-between md:h-20">
-//         <Link
-//           href="/"
-//           className="group flex flex-col leading-none"
-//           onClick={() => setOpen(false)}
-//         >
-//           <span className="font-display text-xl font-semibold tracking-wide text-forest md:text-2xl">
-//             GANESH ENTERPRISES
-//           </span>
-//           <span className="mt-1 text-[9px] font-medium uppercase tracking-[0.3em] text-gold md:text-[10px]">
-//             Fiber Murti Manufacturer · Mumbai
-//           </span>
-//         </Link>
-
-//         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
-//           {nav.map((n) => (
-//             <Link
-//               key={n.href}
-//               href={n.href}
-//               className="text-sm font-medium text-forest/80 transition-colors hover:text-forest"
-//             >
-//               {n.label}
-//             </Link>
-//           ))}
-//         </nav>
-
-//         <div className="hidden lg:block">
-//           <WhatsAppButton
-//             message={whatsappMessages.general}
-//             label="WhatsApp"
-//             variant="primary"
-//             className="!px-5 !py-2.5"
-//           />
-//         </div>
-
-//         <button
-//           className="flex h-10 w-10 items-center justify-center rounded-sm text-forest lg:hidden"
-//           onClick={() => setOpen(!open)}
-//           aria-label={open ? "Close menu" : "Open menu"}
-//           aria-expanded={open}
-//         >
-//           {open ? <X size={24} /> : <Menu size={24} />}
-//         </button>
-//       </div>
-
-//       {open && (
-//         <div className="fixed inset-x-0 top-16 bottom-0 z-40 bg-ivory lg:hidden">
-//           <nav className="container-custom flex flex-col gap-1 py-6">
-//             {nav.map((n) => (
-//               <Link
-//                 key={n.href}
-//                 href={n.href}
-//                 onClick={() => setOpen(false)}
-//                 className="border-b border-forest/10 py-4 font-display text-xl text-forest"
-//               >
-//                 {n.label}
-//               </Link>
-//             ))}
-//             <div className="mt-6">
-//               <WhatsAppButton
-//                 message={whatsappMessages.general}
-//                 label="Chat on WhatsApp"
-//                 variant="primary"
-//                 className="w-full"
-//               />
-//             </div>
-//           </nav>
-//         </div>
-//       )}
-//     </header>
-//   );
-// }
-
-
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
@@ -115,6 +13,7 @@ const nav = [
   { href: "/wholesale", label: "Wholesale" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
+  // { href: "/blog", label: "Blog" },
 ];
 
 export default function Navbar() {

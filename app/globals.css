@@ -76,6 +76,21 @@
   .card-premium {
     @apply border border-charcoal/10 bg-white shadow-card transition-shadow duration-300 hover:shadow-lg;
   }
+   .prose h2 {
+    @apply font-display text-2xl text-maroon mt-10 mb-4;
+  }
+  .prose h3 {
+    @apply font-display text-xl text-maroon mt-8 mb-3;
+  }
+  .prose p {
+    @apply text-charcoal/80 leading-relaxed mb-5;
+  }
+  .prose ul {
+    @apply list-disc pl-6 mb-5 space-y-2 text-charcoal/80;
+  }
+  .prose a {
+    @apply text-maroon underline underline-offset-2 hover:text-gold;
+  }
 }
 
 

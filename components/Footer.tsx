@@ -64,6 +64,7 @@ export default function Footer() {
               { href: "/wholesale", label: "Wholesale" },
               { href: "/about", label: "About Us" },
               { href: "/contact", label: "Contact" },
+              { href: "/blog", label: "Blog" },
             ].map((l) => (
               <li key={l.href}>
                 <Link
