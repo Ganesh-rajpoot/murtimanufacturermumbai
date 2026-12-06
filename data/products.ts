@@ -114,29 +114,3 @@ export const products: Product[] = [
     featured: true,
   },
 ];
-
-  // -------- New products for retail, decor & bulk segments --------
-  {
-    id: "ganesh-fiber-murti-gift-finish",
-    name: "Ganesh Fiber Murti (Gift Finish)",
-    category: "Hindu Statues",
-    image: "/images/products/ganesh-gift.jpg",
-    size: "Available on Request",
-    featured: true,
-  },
-  {
-    id: "buddha-decor-statue",
-    name: "Buddha Decor Statue",
-    category: "Buddha",
-    image: "/images/products/buddha-decor.jpg",
-    size: "Available on Request",
-    featured: true,
-  },
-  {
-    id: "decorative-garden-fiber-statue",
-    name: "Decorative Garden Fiber Statue",
-    category: "Garden & Decorative",
-    image: "/images/products/garden-decor.jpg",
-    size: "Available on Request",
-    featured: false,
-  },
