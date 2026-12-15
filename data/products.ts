@@ -25,14 +25,14 @@ export const categories: {
     slug: "hindu-statues",
     description:
       "Ganesh, Shiva, Krishna, Durga and other deity murtis crafted in fiber with detailed finishing.",
-    image: "/images/categories/hindu.jpg",
+    image: "/images/categories/hindu.png",
   },
   {
     name: "Christian Statues",
     slug: "christian-statues",
     description:
       "Jesus, Mother Mary and saint statues manufactured to order for churches and homes.",
-    image: "/images/categories/christian.jpg",
+    image: "/images/categories/jesus.jpeg",
   },
   {
     name: "Buddha",
@@ -46,14 +46,14 @@ export const categories: {
     slug: "garden-decorative",
     description:
       "Decorative fiberglass sculptures and garden statues built for weather resistance.",
-    image: "/images/categories/garden.jpg",
+    image: "/images/categories/garden.png",
   },
   {
     name: "Custom Sculptures",
     slug: "custom-sculptures",
     description:
       "Bespoke fiberglass sculptures manufactured to your design, reference or requirement.",
-    image: "/images/categories/garden.jpg",
+    image: "/images/categories/custom.png",
   },
 ];
 
@@ -78,7 +78,7 @@ export const products: Product[] = [
     id: "krishna-fiber-murti",
     name: "Krishna Fiber Murti",
     category: "Hindu Statues",
-    image: "/images/products/krishna.jpg",
+    image: "/images/products/krishna.png",
     size: "Available on Request",
     featured: true,
   },

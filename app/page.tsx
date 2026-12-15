@@ -658,7 +658,7 @@ export default function HomePage() {
 
           <div className="relative aspect-[4/5] w-full overflow-hidden lg:aspect-square">
             <Image
-              src="/images/hero/jesus.jpeg"
+              src="/images/hero/ganesh_idol.png"
               alt="Premium fiber murti manufactured by Ganesh Enterprises, Mumbai"
               fill
               priority
@@ -865,7 +865,7 @@ export default function HomePage() {
           </div>
           <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
             {[
-              "gallery-1.jpeg",
+              "gallery-7.png",
               "gallery-2.png",
               "gallery-3.png",
               "gallery-4.jpeg",
