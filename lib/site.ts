@@ -15,6 +15,8 @@ export const siteConfig = {
   ],
   whatsappNumber: "916306113942",
   whatsappDisplay: "+91 63061 13942",
+  instagramUrl: "https://www.instagram.com/murtimanufacturermumbai?fqnt=ZzJhdmQ4bjB1dnVx",
+  facebookUrl: "https://www.facebook.com/share/1AgaicuzuN/",
   location: "Mumbai, Maharashtra, India",
   // ✅ GST details
   gstin: "27JRMPK5870E1Z9",
