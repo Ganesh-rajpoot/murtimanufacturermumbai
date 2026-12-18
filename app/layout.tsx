@@ -156,6 +156,10 @@ export const metadata: Metadata = {
   keywords: siteConfig.keywords,
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,
+  other: {
+    "business-profile-verification":
+      "h_VatLo-UHBdpBvM6iM-cJJwVj7N8BkUmkDqrfjHapM",
+  },
 
   // Open Graph - WhatsApp, Facebook, LinkedIn
   openGraph: {
