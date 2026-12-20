@@ -159,6 +159,7 @@ export const metadata: Metadata = {
   other: {
     "business-profile-verification":
       "h_VatLo-UHBdpBvM6iM-cJJwVj7N8BkUmkDqrfjHapM",
+    "msvalidate.01": "AF4E8AB4A3C623D07F84BD3E4E1FE1A1",
   },
 
   // Open Graph - WhatsApp, Facebook, LinkedIn
